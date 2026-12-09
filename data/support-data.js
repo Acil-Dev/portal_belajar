@@ -14,7 +14,7 @@ const SUPPORT_DATA = {
     qris: {
         title: "Dukung Pengembangan Portal Belajar 🚀",
         description: "Portal ini dibuat gratis untuk membantu pejuang UTBK-SNBT. Jika bermanfaat, berikan apresiasi donasi via QRIS di bawah ini untuk biaya operasional & server.",
-        imageUrl: "assets/icons/qris-code.png",
+        imageUrl: "assets/Qris/qris.png",
         note: "Bisa discan pakai GoPay, OVO, Dana, ShopeePay, BCA, Mandiri, BRI, & semua aplikasi m-Banking/e-Wallet."
     },
     gasEndpoint: "https://script.google.com/macros/s/AKfycbzpV0e-RAK5vYA_M_pBKhQz81n_lBAC448Y_1vX-KUsuYpC1Tp2xhBdTsV-4-UW5QOqiw/exec" // Ganti dengan URL Web App GAS kamu
