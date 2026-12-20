@@ -22,4 +22,4 @@ Menggunakan Node.js / Python Server (Opsional):
 👨‍💻 Pengembang
 Developer: acil_dev
 Role: Full-stack Frontend Developer & UI/UX Designer
-Dibuat dengan semangat untuk membantu kemajuan pendidikan siswa SMA di Indonesia! 🇮🇩
+Dibuat dengan semangat untuk membantu kemajuan pendidikan SMA di Indonesia! 🇮🇩
