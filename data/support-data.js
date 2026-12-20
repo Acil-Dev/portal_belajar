@@ -9,7 +9,7 @@ const SUPPORT_DATA = {
     developer: {
         name: "Developer Portal Belajar",
         whatsapp: "6285119514392",
-        email: "support@portalbelajar.com"
+        email: "portalbelajarr@gmail.com"
     },
     qris: {
         title: "Dukung Pengembangan Portal Belajar 🚀",
