@@ -1,6 +1,5 @@
 /**
- * data/quotes.js - Database Kutipan Motivasi Belajar & SNBT
- * Fungsi: Menyimpan koleksi quote inspiratif untuk memotivasi siswa di dashboard.
+ * data/quotes.js - Database Kutipan
  */
 
 const QUOTES_DATA = [
@@ -49,41 +48,43 @@ const QUOTES_DATA = [
         author: "Someone"
     },
     {
-        quote: "bermimpilah dalam hidup, jangan hidup dalam mimpi"
+        quote: "bermimpilah dalam hidup, jangan hidup dalam mimpi",
         author: "andrea"
     },
     {
-        quote: "Satu-satunya cara untuk melakukan pekerjaan hebat adalah dengan mencintai apa yang kamu lakukan."
+        quote: "Satu-satunya cara untuk melakukan pekerjaan hebat adalah dengan mencintai apa yang kamu lakukan.",
         author: "steve jobs"
     },
     {
-        quote: "Jangan mencintai seseorang seperti bunga, karena bunga mati kala musim berganti. Cintailah mereka seperti sungai, karena sungai mengalir selamanya."
+        quote: "Jangan mencintai seseorang seperti bunga, karena bunga mati kala musim berganti. Cintailah mereka seperti sungai, karena sungai mengalir selamanya.",
         author: "jalaludin rumi (penyair)"
     },
     {
-        quote: "jangan takut terlambat, takutlah jika hanaya berdiri diam"
+        quote: "jangan takut terlambat, takutlah jika hanaya berdiri diam",
         author: "anonim"
     },
     {
-        quote: "Cinta terdiri dari satu jiwa yang menghuni dua tubuh."
+        quote: "Cinta terdiri dari satu jiwa yang menghuni dua tubuh.",
         author: "aristoteles"
     },
     {
-        quote: "Hal terbaik untuk dipegang dalam hidup adalah satu sama lain."
+        quote: "Hal terbaik untuk dipegang dalam hidup adalah satu sama lain.",
         author: "audrey hepburn"
     },
     {
-        quote: "Hidup yang tidak direfleksikan tidak layak untuk dijalani."
+        quote: "Hidup yang tidak direfleksikan tidak layak untuk dijalani.",
         author: "socrates"
     },
     {
-        quote: "Kebahagiaan hidupmu bergantung pada kualitas pikiranmu."
+        quote: "Kebahagiaan hidupmu bergantung pada kualitas pikiranmu.",
         author: "marcus aurelius"
     },
     {
-        quote: "Barang siapa memiliki 'mengapa' untuk hidup, ia akan mampu menanggung hampir semua 'bagaimana'."
-        author "Friedrich Nietzsche"
+        quote: "Barang siapa memiliki 'mengapa' untuk hidup, ia akan mampu menanggung hampir semua 'bagaimana'.",
+        author: "Friedrich Nietzsche"
     }
+];
+
 if (typeof window !== 'undefined') {
     window.QUOTES_DATA = QUOTES_DATA;
 }
